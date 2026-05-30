@@ -1,0 +1,8 @@
+name = input("Enter your name : ")
+Date_of_Birth = input("Enter your Date of Birth: ")
+age = input("Enter your age: ")
+city = input(" Enter your City: ")
+country = input("Enter your Country: ")
+population = input("Enter your Population: ")
+message = "My name is {} and i'm {} years old i was born on {} i live in {} in {} and the population of my city is {} ".format (name, age, Date_of_Birth, city, country, population)
+print(message)
